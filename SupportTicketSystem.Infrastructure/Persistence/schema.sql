@@ -79,7 +79,7 @@ create table ticket_categories (
 create table tickets (
 	id uuid primary key default gen_random_uuid(),
 	user_id uuid not null references users(id) on delete cascade,
-	agent_assigned_to uuid not null references users (id) on delete set null,
+	agent_assigned_to uuid references users (id) on delete set null,
 	title text not null,
 	description text,
 	category varchar(16) not null references ticket_categories(slug) on delete restrict,
