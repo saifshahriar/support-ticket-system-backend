@@ -1,0 +1,20 @@
+#!/bin/sh
+# Verify every C# file matches the repository .clang-format style before
+# the commit is recorded.
+#
+# Install it with:
+#   cp scripts/pre-commit .git/hooks/pre-commit
+#   chmod +x .git/hooks/pre-commit
+set -e
+
+repo_root=$(git rev-parse --show-toplevel)
+
+if [ ! -x "$repo_root/scripts/format-check.sh" ]; then
+	exit 0
+fi
+
+"$repo_root/scripts/format-check.sh" || {
+	echo ""
+	echo "Commit aborted: run ./scripts/format.sh and stage the result."
+	exit 1
+}
