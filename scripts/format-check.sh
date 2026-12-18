@@ -5,6 +5,7 @@
 #   *.cs             - clang-format, using the repository .clang-format
 #   *.sln *.slnx     - xmlformat, 4-space indent
 #   *.csproj *.xml   - xmlformat, 4-space indent
+#   *.json           - biome
 #
 # Fails with a non-zero exit code when any file needs reformatting.
 set -euo pipefail
@@ -14,7 +15,7 @@ cd "$root"
 
 mapfile -t sources < <(
   find . \( -name '*.cs' -o -name '*.sln' -o -name '*.slnx' \
-    -o -name '*.csproj' -o -name '*.xml' \) \
+    -o -name '*.csproj' -o -name '*.xml' -o -name '*.json' \) \
     -not -path './.git/*' -not -path '*/obj/*' -not -path '*/bin/*'
 )
 
@@ -64,6 +65,13 @@ for file in "${sources[@]}"; do
       )"
 
       if [ -n "$warnings" ]; then
+        echo "needs format: $file"
+        failed=1
+      fi
+      ;;
+    *.json)
+      # biome exits non-zero when a file is not formatted.
+      if ! biome format "$file" >/dev/null 2>&1; then
         echo "needs format: $file"
         failed=1
       fi

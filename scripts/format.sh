@@ -4,6 +4,7 @@
 #   *.cs             - clang-format, using the repository .clang-format
 #   *.sln *.slnx     - xmlformat, 4-space indent
 #   *.csproj *.xml   - xmlformat, 4-space indent
+#   *.json           - biome
 #
 # Run it before committing - no unformatted code is allowed to land on
 # the branch.
@@ -14,7 +15,7 @@ cd "$root"
 
 mapfile -t sources < <(
   find . \( -name '*.cs' -o -name '*.sln' -o -name '*.slnx' \
-    -o -name '*.csproj' -o -name '*.xml' \) \
+    -o -name '*.csproj' -o -name '*.xml' -o -name '*.json' \) \
     -not -path './.git/*' -not -path '*/obj/*' -not -path '*/bin/*'
 )
 
@@ -25,10 +26,12 @@ fi
 
 cs_files=()
 xml_files=()
+json_files=()
 
 for file in "${sources[@]}"; do
   case "$file" in
     *.cs) cs_files+=("$file") ;;
+    *.json) json_files+=("$file") ;;
     *) xml_files+=("$file") ;;
   esac
 done
@@ -67,4 +70,26 @@ if [ ${#xml_files[@]} -gt 0 ]; then
   done
 
   echo "Formatted ${#xml_files[@]} XML file(s)."
+fi
+
+if [ ${#json_files[@]} -gt 0 ]; then
+  for file in "${json_files[@]}"; do
+    # biome drops the byte order mark when it rewrites a file, so it
+    # is put back afterwards.
+    had_bom=0
+    if [ "$(head -c 3 "$file" | xxd -p)" = "efbbbf" ]; then
+      had_bom=1
+    fi
+
+    biome format --write "$file" >/dev/null
+
+    if [ "$had_bom" -eq 1 ] \
+      && [ "$(head -c 3 "$file" | xxd -p)" != "efbbbf" ]; then
+      printf '\xef\xbb\xbf' > "$file.bom"
+      cat "$file" >> "$file.bom"
+      mv "$file.bom" "$file"
+    fi
+  done
+
+  echo "Formatted ${#json_files[@]} JSON file(s)."
 fi
