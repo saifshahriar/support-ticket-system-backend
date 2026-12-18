@@ -1,0 +1,17 @@
+{
+	"Logging": {
+		"LogLevel": {
+			"Default": "Information",
+			"Microsoft.AspNetCore": "Warning"
+		}
+	},
+	"AllowedHosts": "*",
+	"SupportSettings": {
+		"MaxAttachmentSizeInBytes": 5242880,
+		"AllowedAttachmentExtensions": [ ".png", ".jpg", ".jpeg", ".gif", ".pdf", ".txt" ],
+		"AppName": "SupportTicketSystem"
+	},
+	"ConnectionStrings": {
+		"DefaultConnection": "<YOUR_CONNECTION_STRING_HERE>"
+	}
+}
