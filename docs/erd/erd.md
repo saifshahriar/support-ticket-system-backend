@@ -8,6 +8,7 @@
 
 ```mermaid
 erDiagram
+    users ||--|{ accounts : "has accounts"
     tickets ||--o{ tickets_storage : "has files"
     tickets ||--o{ ticket_replies : "has replies"
     tickets ||--o{ ticket_assignments : "has assignments"
@@ -30,7 +31,18 @@ erDiagram
         uuid id PK
         varchar handle UK
         varchar email UK
+        varchar phone UK
+        boolean email_verified
+        boolean phone_verified
         user_role role
+    }
+
+    accounts {
+        uuid id PK
+        uuid user_id FK
+        account_provider provider
+        text provider_account_id UK
+        text password_hash
     }
 
     ticket_categories {
@@ -117,3 +129,4 @@ erDiagram
 | 15  | is rated by       | `tickets`           | `feedback`               | `ticket_id`          | 0..1                     | 0..1                            | SET NULL  |
 | 16  | gives             | `users`             | `feedback`               | `user_id`            | 0..N                     | 0..1                            | SET NULL  |
 | 17  | is rated as agent | `users`             | `feedback`               | `agent_assigned_to`  | 0..N                     | 0..1                            | SET NULL  |
+| 18  | has accounts      | `users`             | `accounts`               | `user_id`            | 1..N                     | exactly 1                       | CASCADE   |

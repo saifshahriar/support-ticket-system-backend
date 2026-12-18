@@ -7,11 +7,13 @@ drop table if exists tickets_storage;
 drop table if exists tickets;
 drop table if exists ticket_categories;
 drop table if exists users;
+drop table if exists accounts;
 
 drop type if exists notification_type;
 drop type if exists ticket_priority;
 drop type if exists ticket_status;
 drop type if exists user_role;
+drop type if exists account_provider;
 -- END cleanup
 
 
@@ -35,7 +37,9 @@ create table users (
 	lastname varchar(24) not null,
 	handle varchar(16) not null unique,
 	email varchar(256) not null unique,
-	phone varchar(10) not null unique,
+	phone varchar(10) unique,
+	email_verified boolean default false,
+	phone_verified boolean default false,
 	role user_role not null default 'CUSTOMER',
 	created_at timestamptz not null default now(),
 	updated_at timestamptz,
@@ -52,6 +56,42 @@ create trigger users_updated_at
 	for each row
 execute function set_updated_at();
 -- END users
+
+
+-- BEGIN accounts
+create type account_provider as enum (
+	'EMAIL',
+	'PHONE'
+);
+
+create table accounts (
+	id uuid primary key default gen_random_uuid(),
+	user_id uuid not null references users(id) on delete cascade,
+	provider account_provider not null,
+	provider_account_id text not null unique,
+	password_hash text,
+	created_at timestamptz not null default now(),
+	updated_at timestamptz,
+
+	constraint accounts_provider_identifier_unique
+		unique (provider, provider_account_id),
+
+	constraint accounts_user_provider_unique
+		unique (user_id, provider),
+
+	constraint accounts_password_hash_check
+		check (
+			(provider = 'EMAIL' and password_hash is not null)
+			or
+			(provider = 'PHONE' and password_hash is null)
+		)
+);
+
+create trigger accounts_updated_at
+	before update on accounts
+	for each row
+execute function set_updated_at();
+-- END accounts
 
 
 -- BEGIN tickets
