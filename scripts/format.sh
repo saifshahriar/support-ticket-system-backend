@@ -1,21 +1,70 @@
 #!/usr/bin/env bash
-# Formats every C# source file in the solution with the repository
-# .clang-format style. Run it before committing - no unformatted code
-# is allowed to land on the branch.
+# Formats the sources in this repository:
+#
+#   *.cs             - clang-format, using the repository .clang-format
+#   *.sln *.slnx     - xmlformat, 4-space indent
+#   *.csproj *.xml   - xmlformat, 4-space indent
+#
+# Run it before committing - no unformatted code is allowed to land on
+# the branch.
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$root"
 
-mapfile -t files < <(
-  find . -name '*.cs' -not -path './.git/*' -not -path '*/obj/*' \
-    -not -path '*/bin/*'
+mapfile -t sources < <(
+  find . \( -name '*.cs' -o -name '*.sln' -o -name '*.slnx' \
+    -o -name '*.csproj' -o -name '*.xml' \) \
+    -not -path './.git/*' -not -path '*/obj/*' -not -path '*/bin/*'
 )
 
-if [ ${#files[@]} -eq 0 ]; then
-  echo "No C# files found."
+if [ ${#sources[@]} -eq 0 ]; then
+  echo "No source files found."
   exit 0
 fi
 
-clang-format --style=file -i "${files[@]}"
-echo "Formatted ${#files[@]} file(s)."
+cs_files=()
+xml_files=()
+
+for file in "${sources[@]}"; do
+  case "$file" in
+    *.cs) cs_files+=("$file") ;;
+    *) xml_files+=("$file") ;;
+  esac
+done
+
+if [ ${#cs_files[@]} -gt 0 ]; then
+  clang-format --style=file -i "${cs_files[@]}"
+  echo "Formatted ${#cs_files[@]} C# file(s)."
+fi
+
+if [ ${#xml_files[@]} -gt 0 ]; then
+  for file in "${xml_files[@]}"; do
+    # xmlformat drops the byte order mark, which .NET project files
+    # carry, so it is put back afterwards.
+    had_bom=0
+    if [ "$(head -c 3 "$file" | xxd -p)" = "efbbbf" ]; then
+      had_bom=1
+    fi
+
+    tmp="$(mktemp)"
+
+    if xmlformat --indent 4 --eof-newline --outfile "$tmp" \
+      "$file" >/dev/null 2>&1; then
+      if [ "$had_bom" -eq 1 ]; then
+        printf '\xef\xbb\xbf' > "$file"
+      else
+        : > "$file"
+      fi
+      cat "$tmp" >> "$file"
+    else
+      echo "Failed to format $file" >&2
+      rm -f "$tmp"
+      exit 1
+    fi
+
+    rm -f "$tmp"
+  done
+
+  echo "Formatted ${#xml_files[@]} XML file(s)."
+fi
