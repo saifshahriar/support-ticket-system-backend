@@ -10,12 +10,12 @@ indent_size = 4
 tab_width = 4
 
 [*.{csproj,slnx,props,targets,json,yml,yaml}]
-indent_style = space
-indent_size = 2
+indent_style = tab
+indent_size = 4
 
 [*.md]
-indent_style = space
-indent_size = 2
+indent_style = tab
+indent_size = 4
 trim_trailing_whitespace = false
 
 [*.cs]
@@ -43,5 +43,5 @@ csharp_style_expression_bodied_accessors = when_on_single_line:suggestion
 dotnet_style_prefer_conditional_expression_over_return = false:suggestion
 
 [*.{sh,bash}]
-indent_style = space
-indent_size = 2
+indent_style = tab
+indent_size = 4
