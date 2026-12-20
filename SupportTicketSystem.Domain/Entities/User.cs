@@ -27,8 +27,6 @@ public class User(string firstName, string lastName, string handle,
 			    "Email address must be longer than 8 characters.");
 		}
 		return email;
-	public override string DescribeRecord() {
-		return $"{base.DescribeRecord()}\nUser: FirstName: {FirstName}, LastName: {LastName}, Email: {Email}";
 	}
 
 	// NOTE: Don't implement this now, phone number validation should be done in
@@ -46,4 +44,11 @@ public class User(string firstName, string lastName, string handle,
 	// 	return phone;
 	// }
 
+	public void
+	SetEmailVerificationStatus(bool status) => EmailVerified = status;
+
+	public void
+	SetPhoneVerificationStatus(bool status) => EmailVerified = status;
+
+	public void SetRole(UserRole role) => Role = role;
 }
