@@ -51,4 +51,14 @@ public class User(string firstName, string lastName, string handle,
 	SetPhoneVerificationStatus(bool status) => EmailVerified = status;
 
 	public void SetRole(UserRole role) => Role = role;
+
+	public void UpdateInformation(string firstName, string lastName,
+	                              string handle, string email, string phone) {
+		FirstName = NormalizeRequiredString(firstName);
+		LastName  = NormalizeRequiredString(lastName);
+		Handle    = NormalizeRequiredString(handle);
+		Email     = ValidateEmail(email);
+		Phone     = NormalizeRequiredString(phone);
+		UpdatedAt = DateTime.Now;
+	}
 }
