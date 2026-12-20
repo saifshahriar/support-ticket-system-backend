@@ -81,9 +81,7 @@ create table accounts (
 
 	constraint accounts_password_hash_check
 		check (
-			(provider = 'EMAIL' and password_hash is not null)
-			or
-			(provider = 'PHONE' and password_hash is null)
+			(provider in ('EMAIL', 'PHONE') and password_hash is not null)
 		)
 );
 
