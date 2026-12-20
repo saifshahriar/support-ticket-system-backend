@@ -7,4 +7,9 @@ public class TicketReply(Guid ticketId, Guid repliedBy, string replyText) :
 	public string ReplyText {
 		get; private set;
 	} = NormalizeRequiredString(replyText);
+
+	public void UpdateReply(string replyText) {
+		ReplyText = NormalizeRequiredString(replyText);
+		UpdatedAt = DateTime.UtcNow;
+	}
 }
