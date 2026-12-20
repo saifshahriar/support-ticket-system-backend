@@ -117,7 +117,7 @@ create table ticket_categories (
 create table tickets (
 	id uuid primary key default uuidv7(),
 	user_id uuid not null references users(id) on delete cascade,
-	agent_assigned_to uuid references users (id) on delete set null,
+	assigned_agent_id uuid references users (id) on delete set null,
 	title text not null,
 	description text,
 	category varchar(16) not null references ticket_categories(slug) on delete restrict,
@@ -173,7 +173,7 @@ create table ticket_history (
 	old_value jsonb,
 	new_value jsonb,
 
-	created_at timestamptz not null default now()
+	recorded_at timestamptz not null default now()
 );
 
 create trigger ticket_categories_updated_at
