@@ -10,4 +10,9 @@ public class TicketCategory(string slug, string categoryTitle,
 	public string? Description { get; private set; } = description;
 	public DateTime CreatedAt { get; private set; }  = DateTime.UtcNow;
 	public DateTime UpdatedAt { get; private set; }
+
+	public void UpdateDescription(string description) {
+		Description = NormalizeRequiredString(description);
+		UpdatedAt   = DateTime.UtcNow;
+	}
 }
