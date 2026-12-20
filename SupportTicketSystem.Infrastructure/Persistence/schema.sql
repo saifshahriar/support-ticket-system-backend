@@ -233,9 +233,9 @@ create table feedback (
 	id uuid primary key default uuidv7(),
 	ticket_id uuid references tickets(id) on delete set null,
 	user_id uuid references users(id) on delete set null,
-	agent_assigned_to uuid references users(id) on delete set null,
+	assigned_agent_id uuid references users(id) on delete set null,
 	star int not null default 0,
-	feedback text,
+	message text,
 	created_at timestamptz not null default now(),
 	updated_at timestamptz,
 
