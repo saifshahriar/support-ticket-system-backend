@@ -16,7 +16,8 @@ public class Feedback(Guid ticketId, Guid userId, Guid assignedAgentId,
 			                            nameof(message));
 		}
 
-		Message = message;
+		Message   = message;
+		UpdatedAt = DateTime.UtcNow;
 	}
 
 	public void UpdateMessage(string message) {
@@ -25,10 +26,14 @@ public class Feedback(Guid ticketId, Guid userId, Guid assignedAgentId,
 			                            nameof(message));
 		}
 
-		Message = message;
+		Message   = message;
+		UpdatedAt = DateTime.UtcNow;
 	}
 
-	public void UpdateStar(int star) => Star = ValidateStar(star);
+	public void UpdateStar(int star) {
+		Star      = ValidateStar(star);
+		UpdatedAt = DateTime.UtcNow;
+	}
 
 	private static int ValidateStar(int star) {
 		if (star < 1 || star > 5) {
