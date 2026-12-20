@@ -37,7 +37,7 @@ create table users (
 	lastname varchar(24) not null,
 	handle varchar(16) not null unique,
 	email varchar(256) not null unique,
-	phone varchar(10) unique,
+	phone varchar(64) unique, -- phone number shouldn't be bind to BD locale only.
 	email_verified boolean default false,
 	phone_verified boolean default false,
 	role user_role not null default 'CUSTOMER',
