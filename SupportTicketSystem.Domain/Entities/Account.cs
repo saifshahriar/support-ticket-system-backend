@@ -15,4 +15,11 @@ public class Account(Guid userId, AccountProvider provider,
 	      ? throw new ArgumentException(
 	            "Password hash cannot be empty or whitespace.")
 	      : passwordHash;
+
+	public void UpdateInformation(string providerAccountId,
+	                              string passwordHash) {
+		ProviderAccountId = providerAccountId;
+		PasswordHash      = passwordHash;
+		UpdatedAt         = DateTime.UtcNow;
+	}
 }
