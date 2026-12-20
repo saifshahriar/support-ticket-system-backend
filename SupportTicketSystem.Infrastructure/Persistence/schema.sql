@@ -32,7 +32,7 @@ $$ language plpgsql;
 create type user_role as enum ('CUSTOMER', 'SUPPORT_AGENT', 'ADMIN');
 
 create table users (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	firstname varchar(24) not null,
 	lastname varchar(24) not null,
 	handle varchar(16) not null unique,
@@ -65,7 +65,7 @@ create type account_provider as enum (
 );
 
 create table accounts (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	user_id uuid not null references users(id) on delete cascade,
 	provider account_provider not null,
 	provider_account_id text not null unique,
@@ -117,7 +117,7 @@ create table ticket_categories (
 );
 
 create table tickets (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	user_id uuid not null references users(id) on delete cascade,
 	agent_assigned_to uuid references users (id) on delete set null,
 	title text not null,
@@ -130,7 +130,7 @@ create table tickets (
 );
 
 create table tickets_storage (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	ticket_id uuid not null references tickets(id) on delete cascade,
 	url text not null unique,
 	created_at timestamptz not null default now(),
@@ -138,7 +138,7 @@ create table tickets_storage (
 );
 
 create table ticket_replies (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	ticket_id uuid not null references tickets(id) on delete cascade,
 	replied_by uuid not null references users(id) on delete cascade,
 	reply_text text not null,
@@ -147,7 +147,7 @@ create table ticket_replies (
 );
 
 create table ticket_replies_storage (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	reply_id uuid not null references ticket_replies(id) on delete cascade,
 	url text not null unique,
 	created_at timestamptz not null default now(),
@@ -155,7 +155,7 @@ create table ticket_replies_storage (
 );
 
 create table ticket_assignments (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	ticket_id uuid not null references tickets(id) on delete cascade,
 	agent_id uuid not null references users(id) on delete restrict,
 	assigned_by uuid references users(id) on delete set null,
@@ -167,7 +167,7 @@ create table ticket_assignments (
 );
 
 create table ticket_history (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	ticket_id uuid not null references tickets(id) on delete cascade,
 	actor_id uuid references users(id) on delete set null,
 
@@ -212,7 +212,7 @@ create type notification_type as enum (
 );
 
 create table notifications (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	ticket_id uuid not null references tickets(id) on delete cascade,
 	user_id uuid not null references users(id) on delete cascade,
 	message text not null,
@@ -232,7 +232,7 @@ create table notifications (
 
 -- BEGIN feedback
 create table feedback (
-	id uuid primary key default gen_random_uuid(),
+	id uuid primary key default uuidv7(),
 	ticket_id uuid references tickets(id) on delete set null,
 	user_id uuid references users(id) on delete set null,
 	agent_assigned_to uuid references users(id) on delete set null,
