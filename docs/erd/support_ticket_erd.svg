@@ -1,0 +1,389 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="1290" viewBox="0 0 1840 1290" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1840" height="1290" fill="#ffffff"/>
+<g transform="translate(160,70)">
+<polyline points="310,530 760,530" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="310,600 760,600" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="910,188 910,420" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="1060,440 1160,440 1160,150 1250,150" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="1060,500 1250,500" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="1400,568 1400,700" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="295,500 295,-30 1600,-30 1600,520 1550,520" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="790,648 790,720 340,720 340,900" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="110,748 110,900" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="200,748 200,900" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="870,648 870,750 570,750 570,900" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="60,660 -20,660 -20,1120 570,1120 570,1068" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="950,648 950,900" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="60,620 -40,620 -40,1140 930,1140 930,1088" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="1030,648 1030,800 1200,800 1200,900" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="60,580 -60,580 -60,1160 1200,1160 1200,1088" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="60,540 -80,540 -80,1180 1260,1180 1260,1088" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="140,500 140,408" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="60" y="500" width="250" height="248" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="60" y="500" width="250" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="185.0" y="519" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">users</text>
+<text x="68" y="542" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="94" y="542" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="302" y="542" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="94" y="562" font-size="12.5" fill="#111">firstname</text>
+<text x="302" y="562" font-size="11" fill="#777" text-anchor="end">varchar(24)</text>
+<text x="94" y="582" font-size="12.5" fill="#111">lastname</text>
+<text x="302" y="582" font-size="11" fill="#777" text-anchor="end">varchar(24)</text>
+<text x="94" y="602" font-size="12.5" fill="#111">handle</text>
+<text x="302" y="602" font-size="11" fill="#777" text-anchor="end">varchar(16) UQ</text>
+<text x="94" y="622" font-size="12.5" fill="#111">email</text>
+<text x="302" y="622" font-size="11" fill="#777" text-anchor="end">varchar(256) UQ</text>
+<text x="94" y="642" font-size="12.5" fill="#111">phone</text>
+<text x="302" y="642" font-size="11" fill="#777" text-anchor="end">varchar(10) UQ</text>
+<text x="94" y="662" font-size="12.5" fill="#111">email_verified</text>
+<text x="302" y="662" font-size="11" fill="#777" text-anchor="end">boolean</text>
+<text x="94" y="682" font-size="12.5" fill="#111">phone_verified</text>
+<text x="302" y="682" font-size="11" fill="#777" text-anchor="end">boolean</text>
+<text x="94" y="702" font-size="12.5" fill="#111">role</text>
+<text x="302" y="702" font-size="11" fill="#777" text-anchor="end">user_role</text>
+<text x="94" y="722" font-size="12.5" fill="#111">created_at</text>
+<text x="302" y="722" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="94" y="742" font-size="12.5" fill="#111">updated_at</text>
+<text x="302" y="742" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="20" y="240" width="250" height="168" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="20" y="240" width="250" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="145.0" y="259" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">accounts</text>
+<text x="28" y="282" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="54" y="282" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="262" y="282" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="28" y="302" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="54" y="302" font-size="12.5" fill="#111">user_id</text>
+<text x="262" y="302" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="54" y="322" font-size="12.5" fill="#111">provider</text>
+<text x="262" y="322" font-size="11" fill="#777" text-anchor="end">account_provider</text>
+<text x="54" y="342" font-size="12.5" fill="#111">provider_account_id</text>
+<text x="262" y="342" font-size="11" fill="#777" text-anchor="end">text UQ</text>
+<text x="54" y="362" font-size="12.5" fill="#111">password_hash</text>
+<text x="262" y="362" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="54" y="382" font-size="12.5" fill="#111">created_at</text>
+<text x="262" y="382" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="54" y="402" font-size="12.5" fill="#111">updated_at</text>
+<text x="262" y="402" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="760" y="420" width="300" height="228" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="760" y="420" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="910.0" y="439" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">tickets</text>
+<text x="768" y="462" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="794" y="462" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="1052" y="462" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="768" y="482" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="794" y="482" font-size="12.5" fill="#111">user_id</text>
+<text x="1052" y="482" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="768" y="502" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="794" y="502" font-size="12.5" fill="#111">agent_assigned_to</text>
+<text x="1052" y="502" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="794" y="522" font-size="12.5" fill="#111">title</text>
+<text x="1052" y="522" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="794" y="542" font-size="12.5" fill="#111">description</text>
+<text x="1052" y="542" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="768" y="562" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="794" y="562" font-size="12.5" fill="#111">category</text>
+<text x="1052" y="562" font-size="11" fill="#777" text-anchor="end">varchar(16)</text>
+<text x="794" y="582" font-size="12.5" fill="#111">status</text>
+<text x="1052" y="582" font-size="11" fill="#777" text-anchor="end">ticket_status</text>
+<text x="794" y="602" font-size="12.5" fill="#111">priority</text>
+<text x="1052" y="602" font-size="11" fill="#777" text-anchor="end">ticket_priority</text>
+<text x="794" y="622" font-size="12.5" fill="#111">created_at</text>
+<text x="1052" y="622" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="794" y="642" font-size="12.5" fill="#111">updated_at</text>
+<text x="1052" y="642" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="760" y="60" width="300" height="128" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="760" y="60" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="910.0" y="79" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">ticket_categories</text>
+<text x="768" y="102" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="794" y="102" font-size="12.5" fill="#111" text-decoration="underline">slug</text>
+<text x="1052" y="102" font-size="11" fill="#777" text-anchor="end">varchar(16)</text>
+<text x="794" y="122" font-size="12.5" fill="#111">category_title</text>
+<text x="1052" y="122" font-size="11" fill="#777" text-anchor="end">varchar(64) UQ</text>
+<text x="794" y="142" font-size="12.5" fill="#111">description</text>
+<text x="1052" y="142" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="794" y="162" font-size="12.5" fill="#111">created_at</text>
+<text x="1052" y="162" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="794" y="182" font-size="12.5" fill="#111">updated_at</text>
+<text x="1052" y="182" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="1250" y="60" width="300" height="128" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="1250" y="60" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="1400.0" y="79" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">tickets_storage</text>
+<text x="1258" y="102" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="1284" y="102" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="1542" y="102" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1258" y="122" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1284" y="122" font-size="12.5" fill="#111">ticket_id</text>
+<text x="1542" y="122" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1284" y="142" font-size="12.5" fill="#111">url</text>
+<text x="1542" y="142" font-size="11" fill="#777" text-anchor="end">text UQ</text>
+<text x="1284" y="162" font-size="12.5" fill="#111">created_at</text>
+<text x="1542" y="162" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="1284" y="182" font-size="12.5" fill="#111">updated_at</text>
+<text x="1542" y="182" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="1250" y="420" width="300" height="148" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="1250" y="420" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="1400.0" y="439" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">ticket_replies</text>
+<text x="1258" y="462" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="1284" y="462" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="1542" y="462" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1258" y="482" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1284" y="482" font-size="12.5" fill="#111">ticket_id</text>
+<text x="1542" y="482" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1258" y="502" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1284" y="502" font-size="12.5" fill="#111">replied_by</text>
+<text x="1542" y="502" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1284" y="522" font-size="12.5" fill="#111">reply_text</text>
+<text x="1542" y="522" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="1284" y="542" font-size="12.5" fill="#111">created_at</text>
+<text x="1542" y="542" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="1284" y="562" font-size="12.5" fill="#111">updated_at</text>
+<text x="1542" y="562" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="1250" y="700" width="300" height="128" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="1250" y="700" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="1400.0" y="719" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">ticket_replies_storage</text>
+<text x="1258" y="742" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="1284" y="742" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="1542" y="742" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1258" y="762" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1284" y="762" font-size="12.5" fill="#111">reply_id</text>
+<text x="1542" y="762" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1284" y="782" font-size="12.5" fill="#111">url</text>
+<text x="1542" y="782" font-size="11" fill="#777" text-anchor="end">text UQ</text>
+<text x="1284" y="802" font-size="12.5" fill="#111">created_at</text>
+<text x="1542" y="802" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="1284" y="822" font-size="12.5" fill="#111">updated_at</text>
+<text x="1542" y="822" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="60" y="900" width="300" height="188" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="60" y="900" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="210.0" y="919" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">ticket_assignments</text>
+<text x="68" y="942" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="94" y="942" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="352" y="942" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="68" y="962" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="94" y="962" font-size="12.5" fill="#111">ticket_id</text>
+<text x="352" y="962" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="68" y="982" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="94" y="982" font-size="12.5" fill="#111">agent_id</text>
+<text x="352" y="982" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="68" y="1002" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="94" y="1002" font-size="12.5" fill="#111">assigned_by</text>
+<text x="352" y="1002" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="94" y="1022" font-size="12.5" fill="#111">assigned_at</text>
+<text x="352" y="1022" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="94" y="1042" font-size="12.5" fill="#111">accepted_at</text>
+<text x="352" y="1042" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="94" y="1062" font-size="12.5" fill="#111">rejected_at</text>
+<text x="352" y="1062" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="94" y="1082" font-size="12.5" fill="#111">ended_at</text>
+<text x="352" y="1082" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="420" y="900" width="300" height="168" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="420" y="900" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="570.0" y="919" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">ticket_history</text>
+<text x="428" y="942" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="454" y="942" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="712" y="942" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="428" y="962" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="454" y="962" font-size="12.5" fill="#111">ticket_id</text>
+<text x="712" y="962" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="428" y="982" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="454" y="982" font-size="12.5" fill="#111">actor_id</text>
+<text x="712" y="982" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="454" y="1002" font-size="12.5" fill="#111">action</text>
+<text x="712" y="1002" font-size="11" fill="#777" text-anchor="end">varchar(32)</text>
+<text x="454" y="1022" font-size="12.5" fill="#111">old_value</text>
+<text x="712" y="1022" font-size="11" fill="#777" text-anchor="end">jsonb</text>
+<text x="454" y="1042" font-size="12.5" fill="#111">new_value</text>
+<text x="712" y="1042" font-size="11" fill="#777" text-anchor="end">jsonb</text>
+<text x="454" y="1062" font-size="12.5" fill="#111">created_at</text>
+<text x="712" y="1062" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="780" y="900" width="300" height="188" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="780" y="900" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="930.0" y="919" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">notifications</text>
+<text x="788" y="942" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="814" y="942" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="1072" y="942" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="788" y="962" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="814" y="962" font-size="12.5" fill="#111">ticket_id</text>
+<text x="1072" y="962" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="788" y="982" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="814" y="982" font-size="12.5" fill="#111">user_id</text>
+<text x="1072" y="982" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="814" y="1002" font-size="12.5" fill="#111">message</text>
+<text x="1072" y="1002" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="814" y="1022" font-size="12.5" fill="#111">type</text>
+<text x="1072" y="1022" font-size="11" fill="#777" text-anchor="end">notification_type</text>
+<text x="814" y="1042" font-size="12.5" fill="#111">is_read</text>
+<text x="1072" y="1042" font-size="11" fill="#777" text-anchor="end">boolean</text>
+<text x="814" y="1062" font-size="12.5" fill="#111">created_at</text>
+<text x="1072" y="1062" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="814" y="1082" font-size="12.5" fill="#111">read_at</text>
+<text x="1072" y="1082" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<rect x="1140" y="900" width="300" height="188" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<rect x="1140" y="900" width="300" height="28" fill="#dbe7f5" stroke="#222" stroke-width="1.8"/>
+<text x="1290.0" y="919" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">feedback</text>
+<text x="1148" y="942" font-size="10" font-weight="bold" fill="#b00020">PK</text>
+<text x="1174" y="942" font-size="12.5" fill="#111" text-decoration="underline">id</text>
+<text x="1432" y="942" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1148" y="962" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1174" y="962" font-size="12.5" fill="#111">ticket_id</text>
+<text x="1432" y="962" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1148" y="982" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1174" y="982" font-size="12.5" fill="#111">user_id</text>
+<text x="1432" y="982" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1148" y="1002" font-size="10" font-weight="bold" fill="#1a5fb4">FK</text>
+<text x="1174" y="1002" font-size="12.5" fill="#111">agent_assigned_to</text>
+<text x="1432" y="1002" font-size="11" fill="#777" text-anchor="end">uuid</text>
+<text x="1174" y="1022" font-size="12.5" fill="#111">star</text>
+<text x="1432" y="1022" font-size="11" fill="#777" text-anchor="end">int (1-5)</text>
+<text x="1174" y="1042" font-size="12.5" fill="#111">feedback</text>
+<text x="1432" y="1042" font-size="11" fill="#777" text-anchor="end">text</text>
+<text x="1174" y="1062" font-size="12.5" fill="#111">created_at</text>
+<text x="1432" y="1062" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<text x="1174" y="1082" font-size="12.5" fill="#111">updated_at</text>
+<text x="1432" y="1082" font-size="11" fill="#777" text-anchor="end">timestamptz</text>
+<line x1="319.0" y1="523.0" x2="319.0" y2="537.0" stroke="#222" stroke-width="1.6"/>
+<line x1="326.0" y1="523.0" x2="326.0" y2="537.0" stroke="#222" stroke-width="1.6"/>
+<line x1="746.0" y1="530.0" x2="760.0" y2="538.0" stroke="#222" stroke-width="1.6"/>
+<line x1="746.0" y1="530.0" x2="760.0" y2="522.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="737.0" cy="530.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="319.0" y1="593.0" x2="319.0" y2="607.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="331.0" cy="600.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="746.0" y1="600.0" x2="760.0" y2="608.0" stroke="#222" stroke-width="1.6"/>
+<line x1="746.0" y1="600.0" x2="760.0" y2="592.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="737.0" cy="600.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="917.0" y1="197.0" x2="903.0" y2="197.0" stroke="#222" stroke-width="1.6"/>
+<line x1="917.0" y1="204.0" x2="903.0" y2="204.0" stroke="#222" stroke-width="1.6"/>
+<line x1="910.0" y1="406.0" x2="902.0" y2="420.0" stroke="#222" stroke-width="1.6"/>
+<line x1="910.0" y1="406.0" x2="918.0" y2="420.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="910.0" cy="397.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1069.0" y1="433.0" x2="1069.0" y2="447.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1076.0" y1="433.0" x2="1076.0" y2="447.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1236.0" y1="150.0" x2="1250.0" y2="158.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1236.0" y1="150.0" x2="1250.0" y2="142.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1227.0" cy="150.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1069.0" y1="493.0" x2="1069.0" y2="507.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1076.0" y1="493.0" x2="1076.0" y2="507.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1236.0" y1="500.0" x2="1250.0" y2="508.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1236.0" y1="500.0" x2="1250.0" y2="492.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1227.0" cy="500.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1407.0" y1="577.0" x2="1393.0" y2="577.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1407.0" y1="584.0" x2="1393.0" y2="584.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1400.0" y1="686.0" x2="1392.0" y2="700.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1400.0" y1="686.0" x2="1408.0" y2="700.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1400.0" cy="677.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="288.0" y1="491.0" x2="302.0" y2="491.0" stroke="#222" stroke-width="1.6"/>
+<line x1="288.0" y1="484.0" x2="302.0" y2="484.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1564.0" y1="520.0" x2="1550.0" y2="512.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1564.0" y1="520.0" x2="1550.0" y2="528.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1573.0" cy="520.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="797.0" y1="657.0" x2="783.0" y2="657.0" stroke="#222" stroke-width="1.6"/>
+<line x1="797.0" y1="664.0" x2="783.0" y2="664.0" stroke="#222" stroke-width="1.6"/>
+<line x1="340.0" y1="886.0" x2="332.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<line x1="340.0" y1="886.0" x2="348.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="340.0" cy="877.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="117.0" y1="757.0" x2="103.0" y2="757.0" stroke="#222" stroke-width="1.6"/>
+<line x1="117.0" y1="764.0" x2="103.0" y2="764.0" stroke="#222" stroke-width="1.6"/>
+<line x1="110.0" y1="886.0" x2="102.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<line x1="110.0" y1="886.0" x2="118.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="110.0" cy="877.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="207.0" y1="757.0" x2="193.0" y2="757.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="200.0" cy="769.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="200.0" y1="886.0" x2="192.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<line x1="200.0" y1="886.0" x2="208.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="200.0" cy="877.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="877.0" y1="657.0" x2="863.0" y2="657.0" stroke="#222" stroke-width="1.6"/>
+<line x1="877.0" y1="664.0" x2="863.0" y2="664.0" stroke="#222" stroke-width="1.6"/>
+<line x1="570.0" y1="886.0" x2="562.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<line x1="570.0" y1="886.0" x2="578.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<line x1="563.0" y1="880.0" x2="577.0" y2="880.0" stroke="#222" stroke-width="1.6"/>
+<line x1="51.0" y1="667.0" x2="51.0" y2="653.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="39.0" cy="660.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="570.0" y1="1082.0" x2="578.0" y2="1068.0" stroke="#222" stroke-width="1.6"/>
+<line x1="570.0" y1="1082.0" x2="562.0" y2="1068.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="570.0" cy="1091.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="957.0" y1="657.0" x2="943.0" y2="657.0" stroke="#222" stroke-width="1.6"/>
+<line x1="957.0" y1="664.0" x2="943.0" y2="664.0" stroke="#222" stroke-width="1.6"/>
+<line x1="950.0" y1="886.0" x2="942.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<line x1="950.0" y1="886.0" x2="958.0" y2="900.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="950.0" cy="877.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="51.0" y1="627.0" x2="51.0" y2="613.0" stroke="#222" stroke-width="1.6"/>
+<line x1="44.0" y1="627.0" x2="44.0" y2="613.0" stroke="#222" stroke-width="1.6"/>
+<line x1="930.0" y1="1102.0" x2="938.0" y2="1088.0" stroke="#222" stroke-width="1.6"/>
+<line x1="930.0" y1="1102.0" x2="922.0" y2="1088.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="930.0" cy="1111.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1037.0" y1="657.0" x2="1023.0" y2="657.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1030.0" cy="669.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1193.0" y1="891.0" x2="1207.0" y2="891.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1200.0" cy="879.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="51.0" y1="587.0" x2="51.0" y2="573.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="39.0" cy="580.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1200.0" y1="1102.0" x2="1208.0" y2="1088.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1200.0" y1="1102.0" x2="1192.0" y2="1088.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1200.0" cy="1111.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="51.0" y1="547.0" x2="51.0" y2="533.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="39.0" cy="540.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="1260.0" y1="1102.0" x2="1268.0" y2="1088.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1260.0" y1="1102.0" x2="1252.0" y2="1088.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1260.0" cy="1111.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<line x1="133.0" y1="491.0" x2="147.0" y2="491.0" stroke="#222" stroke-width="1.6"/>
+<line x1="133.0" y1="484.0" x2="147.0" y2="484.0" stroke="#222" stroke-width="1.6"/>
+<line x1="140.0" y1="422.0" x2="148.0" y2="408.0" stroke="#222" stroke-width="1.6"/>
+<line x1="140.0" y1="422.0" x2="132.0" y2="408.0" stroke="#222" stroke-width="1.6"/>
+<line x1="147.0" y1="428.0" x2="133.0" y2="428.0" stroke="#222" stroke-width="1.6"/>
+<rect x="508.6" y="510" width="52.8" height="16" fill="#fff" opacity="0.9"/>
+<text x="535" y="522" font-size="12" font-style="italic" fill="#333" text-anchor="middle">submits</text>
+<rect x="495.8" y="580" width="78.4" height="16" fill="#fff" opacity="0.9"/>
+<text x="535" y="592" font-size="12" font-style="italic" fill="#333" text-anchor="middle">is assigned</text>
+<rect x="919.0" y="298" width="72.0" height="16" fill="#fff" opacity="0.9"/>
+<text x="922" y="310" font-size="12" font-style="italic" fill="#333" text-anchor="start">classifies</text>
+<rect x="1167.0" y="288" width="65.6" height="16" fill="#fff" opacity="0.9"/>
+<text x="1170" y="300" font-size="12" font-style="italic" fill="#333" text-anchor="start">has files</text>
+<rect x="1115.8" y="480" width="78.4" height="16" fill="#fff" opacity="0.9"/>
+<text x="1155" y="492" font-size="12" font-style="italic" fill="#333" text-anchor="middle">has replies</text>
+<rect x="1407.0" y="628" width="65.6" height="16" fill="#fff" opacity="0.9"/>
+<text x="1410" y="640" font-size="12" font-style="italic" fill="#333" text-anchor="start">has files</text>
+<rect x="676.8" y="-50" width="46.4" height="16" fill="#fff" opacity="0.9"/>
+<text x="700" y="-38" font-size="12" font-style="italic" fill="#333" text-anchor="middle">writes</text>
+<rect x="513.0" y="701" width="104.0" height="16" fill="#fff" opacity="0.9"/>
+<text x="565" y="713" font-size="12" font-style="italic" fill="#333" text-anchor="middle">has assignments</text>
+<rect x="115.0" y="798" width="59.2" height="16" fill="#fff" opacity="0.9"/>
+<text x="118" y="810" font-size="12" font-style="italic" fill="#333" text-anchor="start">works on</text>
+<rect x="205.0" y="798" width="52.8" height="16" fill="#fff" opacity="0.9"/>
+<text x="208" y="810" font-size="12" font-style="italic" fill="#333" text-anchor="start">assigns</text>
+<rect x="680.8" y="731" width="78.4" height="16" fill="#fff" opacity="0.9"/>
+<text x="720" y="743" font-size="12" font-style="italic" fill="#333" text-anchor="middle">has history</text>
+<rect x="273.6" y="1101" width="52.8" height="16" fill="#fff" opacity="0.9"/>
+<text x="300" y="1113" font-size="12" font-style="italic" fill="#333" text-anchor="middle">acts in</text>
+<rect x="957.0" y="768" width="59.2" height="16" fill="#fff" opacity="0.9"/>
+<text x="960" y="780" font-size="12" font-style="italic" fill="#333" text-anchor="start">triggers</text>
+<rect x="450.4" y="1121" width="59.2" height="16" fill="#fff" opacity="0.9"/>
+<text x="480" y="1133" font-size="12" font-style="italic" fill="#333" text-anchor="middle">receives</text>
+<rect x="1075.8" y="780" width="78.4" height="16" fill="#fff" opacity="0.9"/>
+<text x="1115" y="792" font-size="12" font-style="italic" fill="#333" text-anchor="middle">is rated by</text>
+<rect x="600.0" y="1141" width="40.0" height="16" fill="#fff" opacity="0.9"/>
+<text x="620" y="1153" font-size="12" font-style="italic" fill="#333" text-anchor="middle">gives</text>
+<rect x="701.6" y="1161" width="116.8" height="16" fill="#fff" opacity="0.9"/>
+<text x="760" y="1173" font-size="12" font-style="italic" fill="#333" text-anchor="middle">is rated as agent</text>
+<rect x="149.0" y="446" width="84.8" height="16" fill="#fff" opacity="0.9"/>
+<text x="152" y="458" font-size="12" font-style="italic" fill="#333" text-anchor="start">has accounts</text>
+<rect x="1465" y="860" width="200" height="150" fill="#fafafa" stroke="#999"/>
+<text x="1475" y="880" font-size="13" font-weight="bold">Legend</text>
+<line x1="1475" y1="905" x2="1545" y2="905" stroke="#222" stroke-width="1.6"/>
+<line x1="1536.0" y1="912.0" x2="1536.0" y2="898.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1529.0" y1="912.0" x2="1529.0" y2="898.0" stroke="#222" stroke-width="1.6"/>
+<text x="1557" y="909" font-size="12">exactly one</text>
+<line x1="1475" y1="933" x2="1545" y2="933" stroke="#222" stroke-width="1.6"/>
+<line x1="1536.0" y1="940.0" x2="1536.0" y2="926.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1524.0" cy="933.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<text x="1557" y="937" font-size="12">zero or one</text>
+<line x1="1475" y1="961" x2="1545" y2="961" stroke="#222" stroke-width="1.6"/>
+<line x1="1531.0" y1="961.0" x2="1545.0" y2="969.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1531.0" y1="961.0" x2="1545.0" y2="953.0" stroke="#222" stroke-width="1.6"/>
+<circle cx="1522.0" cy="961.0" r="5.5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<text x="1557" y="965" font-size="12">zero or many</text>
+<line x1="1475" y1="989" x2="1545" y2="989" stroke="#222" stroke-width="1.6"/>
+<line x1="1531.0" y1="989.0" x2="1545.0" y2="997.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1531.0" y1="989.0" x2="1545.0" y2="981.0" stroke="#222" stroke-width="1.6"/>
+<line x1="1525.0" y1="996.0" x2="1525.0" y2="982.0" stroke="#222" stroke-width="1.6"/>
+<text x="1557" y="993" font-size="12">one or many</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1YmU3MzQ3Ny0zNjJiLTQ2NGEtYWVlZi01ZTcyZDMxMjlhNTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDusIJ64mPACCPFO9Swbov4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZDlkN2M1Ni01NWU0LTQ4NTctYjFiNS05NDU0OGQyNWQ2OWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNon+2FltJOA1VmULl1w1pq8wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg00Sjnx+ENBosSKA5gX9LifRZpd5LsThw4n27yqr/LGakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaK8Jw1nxv+yWWzIcg9KgUfcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICv1gW7IZAaZutKLzTJxoKYP4AtC1kmuqi3OXmOnHSnlZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GX87Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjViZTczNDc3LTM2MmItNDY0YS1hZWVmLTVlNzJkMzEyOWE1NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNlNTU3ZmUxLTFmNTEtNGM2NC1hMjZmLWNkMDIzY2JjOWYzY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDTRKOfH4Q0GixIoDmBf0uJ9Fml3kuxOHDifbvKqv8sZqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBsexGuEILGxkBvycgpRtbeHiEO84WJ9tqhGrrwEHIs+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggj5TJQKOLydbxv5SgwtD5SNJ5UXLFPmJHLHlFU77dr1t0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCZ3WS9gJoIrqHNnuMq9+r9eZD+v1LlUnRUCCjqyxbJRdgm29iOz42bN68vbuCfXarSHIdijbWYeZOnnWkawYlg=</c2pa:manifest></metadata></svg>
